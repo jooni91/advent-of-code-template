@@ -21,5 +21,3 @@ That's it — the project wiring (input discovery, buffering and benchmarking hook
 
 - Keep per-day classes small and focused on the puzzle.
 - Benchmarking is available via the interactive runner; results are produced by BenchmarkDotNet and written to its artifacts folder.
-
-License: use and adapt freely.
